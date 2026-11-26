@@ -1,0 +1,79 @@
+* {
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+
+body {
+    background: linear-gradient(to right, #06231d, #0c342c, #076653);
+    margin: 0;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    color: aliceblue;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    position: static;
+    margin: 24px auto 0;
+    width: min(500px, calc(100vw - 32px));
+    gap: 15px;
+    align-items: center;
+    padding: 90px;
+    box-sizing: border-box;
+    background: linear-gradient(to right, #06231d, #0c342c, #076653);
+    border: 4px solid #0c342c;
+    border-radius: 12px;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: aliceblue;
+}
+
+input {
+    padding: 10px;
+    box-shadow: 0px 0px 45px 1px #076653;
+    background-color: aliceblue;
+}
+
+button {
+    padding: 22px;
+    padding-left: 34px;
+    padding-right: 34px;
+}
+
+header {
+    background: linear-gradient(to right, #06231d, #0c342c, #076653);
+    margin: 0;
+    padding: 20px;
+}
+
+label {
+    color: aliceblue;
+}
+
+button {
+    background-color: #06231d;
+    box-shadow: 0px 0px 45px 1px #076653;
+}
+
+button:hover {
+    transform: scale(1.5em);
+    transition: 0.5s ease-in-out;
+    background-color: #0c342c;
+}
+
+.change-color {
+    cursor: pointer;
+}

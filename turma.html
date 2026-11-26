@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="turma.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turmas</title>
+</head>
+
+<body>
+    <header>
+        <h1>Site - Verificação de Turmas</h1>
+    </header>
+
+    <main>
+        <a href="Menu.html">Início</a>
+        <a href="aluno.html">Voltar à página anterior</a>
+    </main>
+
+    <div>
+        <form action="post-informacao">
+            <h3>Preencha as informações da turma abaixo: </h3>
+            <label for="name">Nome Completo:</label>
+            <input type="name" placeholder="Digite seu nome completo...">
+
+            <label for="text">Número da Turma:</label>
+            <input type="text" placeholder="Digite o número da sua turma...">
+
+            <label for="text">Período da Turma:</label>
+            <select name="periodo" class="periodo">
+                <option value="ti">Turno:</option>
+                <option value="mo">Manhã</option>
+                <option value="af">Tarde</option>
+                <option value="ev">Noite</option>
+            </select>
+
+            <label for="text">Professor:</label>
+            <select name="Professor" class="professores">
+                <option value="">Leopoldina da Souza</option>
+                <option value="">Teodório da Fonseca</option>
+                <option value="">Takefushi Hakashi</option>
+                <option value="">Gervásio Montenegro</option>
+                <option value="">Rafaela Del Vecchio Diavolone</option>
+            </select>
+
+            <input type="datetime-local" name="hour" class="hours">
+
+            <div class="btn-1">
+                <button type="submit">Confirmar e Enviar</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>

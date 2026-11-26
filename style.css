@@ -1,0 +1,32 @@
+body {
+	margin: 0;
+	min-height: 100vh;
+	background: linear-gradient(to right, #06231d, #0c342c, #076653);
+}
+
+header {
+	padding: 24px;
+	text-align: center;
+}
+
+div {
+	display: flex;
+	gap: 16px;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+h1{
+	color: cornsilk;
+}
+
+button{
+	padding: 20px;
+}
+
+a{
+	text-decoration: none;
+	color: black;
+}

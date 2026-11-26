@@ -1,0 +1,59 @@
+* {
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    color: #1E293B;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    color: #1E293B;
+}
+
+.preencher-inf,
+.informacao {
+    display: grid;
+    justify-content: center;
+}
+
+input {
+    padding: 10px;
+}
+
+select {
+    padding: 14px;
+}
+
+div {
+    gap: 5px;
+}
+
+body {
+    background-color: #f5b700;
+}
+
+label {
+    color: #1E293B;
+    font-weight: 500;
+}
+
+button {
+    padding: 14px;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+a{
+    color: #1E293B;
+    font-weight: 500;
+    
+}

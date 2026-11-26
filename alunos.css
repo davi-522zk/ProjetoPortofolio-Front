@@ -1,0 +1,13 @@
+* {
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+}
+
+table, td, tr, th{
+    padding: 40px;
+}

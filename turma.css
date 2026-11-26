@@ -1,0 +1,53 @@
+* {
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+body {
+    background-color: #f5b700;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+}
+
+div {
+    display: grid;
+    justify-content: center;
+    padding: 34px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid black;
+    padding: 90px;
+    gap: 14px;
+    box-shadow: 0px 0px 11px goldenrod;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    gap: 54px;
+    padding: 34px;
+}
+
+a {
+    color: black;
+    font-weight: 500;
+}
+
+button {
+    padding: 16px;
+}
+
+input {
+    padding: 14px;
+}
+
+select {
+    padding: 14px;
+}

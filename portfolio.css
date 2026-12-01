@@ -231,7 +231,6 @@ h2 {
     height: 132px;
     border: 1.5px solid #111;
     overflow: hidden;
-    background: #ddd;
     margin-top: 20px;
 }
 
@@ -373,4 +372,18 @@ h2 {
         transform: scale(.68);
         transform-origin: left top;
     }
+}
+
+a {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -22px;
+    text-decoration: none;
+    color: #111;
+}
+
+
+.img-and-text {
+    margin-top: 56px;
+    margin-left: 56px;
 }

@@ -3,11 +3,60 @@
     font-optical-sizing: auto;
 }
 
-h1{
+h1 {
     display: flex;
     justify-content: center;
 }
 
-table, td, tr, th{
+header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+header h1 {
+    margin: 22;
+}
+
+header a {
+    justify-self: start;
+    display: inline-flex;
+    align-items: center;
+}
+
+table,
+td,
+tr,
+th {
     padding: 40px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    flex-direction: column;
+}
+
+.arrow-up {
+    padding: 15px;
+}
+
+p {
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+}
+
+button {
+    padding: 25px;
+    border-radius: 10px;
+    align-self: center;
+}
+
+a {
+    display: flex;
+    align-items: flex-end;
+    margin-left: 15px;
+    text-decoration: none;
 }

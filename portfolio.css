@@ -1,0 +1,376 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f4b900;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    width: calc(100% - 100px);
+    height: 40px;
+    margin: 0 auto;
+    border-top: 2px solid #111;
+    border-bottom: 2px solid #111;
+    position: relative;
+    top: 25px;
+}
+
+header p {
+    width: 136px;
+    margin: 0;
+    padding: 10px 0 0 18px;
+    border-right: 1.5px solid #111;
+    font: 700 11px/20px monospace;
+}
+
+main {
+    min-height: 415px;
+    width: calc(100% - 100px);
+    margin: 25px auto 0;
+    display: grid;
+    grid-template-columns: 52% 48%;
+}
+
+section {
+    align-self: end;
+    padding: 0 0 32px 1px;
+}
+
+.intro {
+    font: 800 13px/2 monospace;
+    letter-spacing: 1px;
+}
+
+h1 {
+    margin: 8px 0 4px;
+    font-size: 43px;
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+
+h2 {
+    margin: 5px 0 12px;
+    color: #fff9d9;
+    font-size: 31px;
+    line-height: 1;
+    font-weight: 900;
+    -webkit-text-stroke: 1.5px #111;
+}
+
+.ano {
+    width: 95px;
+    height: 38px;
+    border-top: 2px solid #111;
+    border-bottom: 2px solid #111;
+    display: flex;
+    align-items: center;
+    padding-left: 17px;
+}
+
+.ano span {
+    border-left: 2px solid #111;
+    border-right: 2px solid #111;
+    padding: 3px 8px;
+    font: 700 11px monospace;
+}
+
+.arte {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin-top: 30px;
+    margin-left: 145px;
+}
+
+.topo {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 58px;
+    height: 58px;
+    background: #111;
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.topo::before {
+    content: "";
+    position: absolute;
+    inset: 1.5px;
+    background: #8173c5;
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.topo::after {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 28px;
+    width: 82px;
+    height: 3px;
+    background: #111;
+    transform: rotate(45deg);
+    transform-origin: center;
+}
+
+.estrela-esquerda {
+    position: absolute;
+    left: 7px;
+    top: 7px;
+    width: 44px;
+    height: 44px;
+    background: #111;
+    clip-path: polygon(50% 0, 60% 38%, 100% 50%, 60% 62%, 50% 100%, 40% 62%, 0 50%, 40% 38%);
+}
+
+.circulos {
+    position: absolute;
+    left: 82px;
+    top: 0;
+    width: 172px;
+    height: 58px;
+}
+
+.circulo {
+    position: absolute;
+    width: 58px;
+    height: 58px;
+    border: 1.5px solid #111;
+    border-radius: 50%;
+}
+
+.um {
+    left: 0;
+    background: rgba(255, 196, 0, .55);
+}
+.dois {
+    left: 38px;
+    background: rgba(82, 193, 165, .50);
+}
+.tres {
+    left: 76px;
+    background: rgba(255, 196, 0, .15);
+}
+
+.formas-esquerda {
+    position: absolute;
+    left: 0;
+    top: 66px;
+    width: 58px;
+    height: 232px;
+}
+
+.pilula {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 58px;
+    height: 94px;
+    border: 1.5px solid #111;
+    border-radius: 31px;
+    background: #ffc400;
+    z-index: 3;
+}
+
+.cap {
+    height: 31px;
+    border-bottom: 1.5px solid #111;
+}
+
+.cap{
+    border-radius: 32px 32px 0 0;
+}
+
+
+.linha-meia {
+    position: absolute;
+    left: 0;
+    top: 58px;
+    width: 58px;
+    height: 52px;
+    border: 1.5px solid #111;
+    border-radius: 50%;
+    background: #7FBC8C;
+    z-index: 2;
+    margin-top: 0;
+    
+}
+
+.semicirculo {
+    position: absolute;
+    left: 0;
+    top: 118px;
+    width: 58px;
+    height: 30px;
+    background: #111;
+    border-radius: 31px 31px 0 0;
+    z-index: 3;
+}
+
+.quadrado {
+    position: absolute;
+    left: 0;
+    top: 172px;
+    width: 58px;
+    height: 58px;
+    border: 1.5px solid #111;
+    background:
+    linear-gradient(135deg, transparent 50%, #111 50%, #111 51.5%, transparent 52%),
+    linear-gradient(135deg, #8173c5 50%, #ffc400 50%);
+}
+
+.foto {
+    position: absolute;
+    left: 96px;
+    top: 66px;
+    width: 108px;
+    height: 132px;
+    border: 1.5px solid #111;
+    overflow: hidden;
+    background: #ddd;
+    margin-top: 20px;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 28%;
+}
+
+.foto::before {
+    display: none;
+}
+
+.formas-direita {
+    position: absolute;
+    right: 0;
+    top: 66px;
+    width: 58px;
+    height: 232px;
+}
+
+.azul-claro {
+    display: none;
+}
+
+.meia {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 58px;
+    height: 58px;
+    background: #111;
+    border-radius: 58px 0 0 58px;
+}
+
+.estrela-direita {
+    position: absolute;
+    left: 5px;
+    top: 106px;
+    width: 48px;
+    height: 48px;
+    background: #111;
+    clip-path: polygon(50% 0, 61% 36%, 100% 50%, 61% 64%, 50% 100%, 39% 64%, 0 50%, 39% 36%);
+}
+
+.estrela-direita::after {
+    content: "";
+    position: absolute;
+    inset: 1.5px;
+    background: #ffe09a;
+    clip-path: polygon(50% 0, 61% 36%, 100% 50%, 61% 64%, 50% 100%, 39% 64%, 0 50%, 39% 36%);
+}
+
+.capsula {
+    position: absolute;
+    left: 96px;
+    top: 238px;
+    width: 146px;
+    height: 58px;
+    border: 1.5px solid #111;
+    border-radius: 29px;
+    background:
+        linear-gradient(to bottom,
+            transparent 0 50%,
+            #ffc400 50% 100%);
+}
+
+.capsula::before {
+    content: "";
+    position: absolute;
+    right: -1.5px;
+    top: -1.5px;
+    width: 58px;
+    height: 58px;
+    border: 1.5px solid #111;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, #111 50%, #ffc400 50%);
+}
+
+.capsula::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 29px;
+    border-top: 1.5px solid #111;
+}
+
+.quadrado,
+.verde-claro,
+.capsula {
+    transform: translateY(18px);
+}
+
+.verde-claro {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 58px;
+    height: 58px;
+    background:
+        linear-gradient(135deg, transparent 49%, #111 49%, #111 51.5%, transparent 51.5%),
+        #8edbb9;
+    border: 1.5px solid #111;
+    clip-path: polygon(0 100%, 100% 0, 100% 100%);
+}
+
+
+.topo,
+.verde-claro {
+    filter:
+        drop-shadow(1.5px 0 0 #111)
+        drop-shadow(-1.5px 0 0 #111)
+        drop-shadow(0 1.5px 0 #111)
+        drop-shadow(0 -1.5px 0 #111);
+}
+
+@media (max-width: 700px) {
+    header,
+    main {
+        width: calc(100% - 40px);
+    }
+
+    main {
+        grid-template-columns: 46% 54%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .arte {
+        transform: scale(.68);
+        transform-origin: left top;
+    }
+}

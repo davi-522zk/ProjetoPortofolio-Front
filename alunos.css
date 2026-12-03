@@ -18,6 +18,12 @@ header h1 {
     margin: 22;
 }
 
+body {
+    background-color: #f5b700;
+    color: darkslategrey;
+    font-weight: 500;
+}
+
 header a {
     justify-self: start;
     display: inline-flex;
@@ -59,4 +65,9 @@ a {
     align-items: flex-end;
     margin-left: 15px;
     text-decoration: none;
+    color: aliceblue;
+}
+
+a:hover {
+    text-decoration: underline;
 }

@@ -1,0 +1,63 @@
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: 2px solid black;
+    padding: 14px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1::after {
+    content: "";
+    width: 1.9px;
+    height: 86px;
+    margin-left: 15px;
+    margin-top: -14px;
+    margin-bottom: -14px;
+    background-color: black;
+}
+
+h2, p {
+    display: flex;
+    justify-content: center;
+}
+
+.analise-sis {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    margin-top: 115px;
+}
+
+a {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -76px;
+    margin-right: 54px;
+    text-decoration: none;
+}
+
+body {
+    background-color: #f4b900;
+}
+
+footer {
+    display: flex;
+    position: fixed;
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    z-index: 1;
+    pointer-events: none;
+}
+
+footer img {
+    display: block;
+    width: clamp(48px, 14vw, 112px);
+    max-height: 20vh;
+    object-fit: contain;
+}

@@ -19,8 +19,8 @@ header h1 {
 }
 
 body {
-    background-color: #f5b700;
-    color: darkslategrey;
+    background-color: #ffffff;
+    color: darkblue;
     font-weight: 500;
 }
 
@@ -65,9 +65,10 @@ a {
     align-items: flex-end;
     margin-left: 15px;
     text-decoration: none;
-    color: aliceblue;
+    color: darkblue;
 }
 
 a:hover {
+    color: #B30000;
     text-decoration: underline;
 }

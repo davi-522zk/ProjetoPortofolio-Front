@@ -1,0 +1,132 @@
+/* Base */
+:root {
+    --vermelho: #b30000;
+    --preto: #1a1a1a;
+    --cinza: #666666;
+    --branco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--branco);
+    color: var(--preto);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    position: relative;
+    border: 1px solid var(--vermelho);
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0 0 0 clamp(24px, 5vw, 54px);
+    min-height: 90px;
+    color: var(--vermelho);
+}
+
+h1::after {
+    content: "";
+    width: 1px;
+    height: 70px;
+    margin-left: 20px;
+    background-color: var(--vermelho);
+}
+
+
+
+a {
+    margin-left: 24px;
+    color: var(--vermelho);
+    text-decoration: none;
+}
+
+main {
+    width: min(100% - 32px, 900px);
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    margin: 0 0 32px;
+    color: var(--vermelho);
+}
+
+.self-image {
+    display: flex;
+    justify-content: center;
+    width: min(280px, 70vw);
+    margin: 0 auto 36px;
+    padding: 8px;
+    border: 3px solid var(--preto);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.self-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+section {
+    display: grid;
+    gap: 20px;
+}
+
+h3,
+.about {
+    margin: 0;
+    padding: 20px;
+    border-left: 4px solid var(--vermelho);
+    color: var(--preto);
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    font-weight: normal;
+    line-height: 1.7;
+    text-align: left;
+}
+
+h3::selection {
+    background-color: #b30000;
+    color: aliceblue;
+}
+
+.back-page {
+    color: #b30000;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        min-height: 72px;
+    }
+
+    h1::after {
+        height: 52px;
+    }
+
+    main {
+        padding: 32px 0;
+    }
+
+    h2 {
+        margin-bottom: 24px;
+    }
+
+    h3,
+    .about {
+        padding: 16px;
+    }
+}

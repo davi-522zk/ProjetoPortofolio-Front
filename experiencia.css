@@ -2,7 +2,7 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    border: 2px solid black;
+    border: 2px solid #B30000;
     padding: 14px;
     font-family: "Roboto Condensed", sans-serif;
     font-optical-sizing: auto;
@@ -17,7 +17,7 @@ h1::after {
     margin-left: 15px;
     margin-top: -14px;
     margin-bottom: -14px;
-    background-color: black;
+    background-color: #B30000;
 }
 
 h2, p {
@@ -31,7 +31,10 @@ h2, p {
 }
 
 section {
+    display: grid;
+    justify-content: center;
     margin-top: 115px;
+    font-size: x-large;
 }
 
 a {
@@ -43,7 +46,7 @@ a {
 }
 
 body {
-    background-color: #f4b900;
+    background-color: #FFFFFF;
 }
 
 footer {
@@ -60,4 +63,8 @@ footer img {
     width: clamp(48px, 14vw, 112px);
     max-height: 20vh;
     object-fit: contain;
+}
+
+section, h1 {
+    color: #B30000;
 }

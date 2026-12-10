@@ -44,6 +44,7 @@ section {
 .intro {
     font: 800 13px/2 monospace;
     letter-spacing: 1px;
+    margin-top: -302px;
 }
 
 h1 {
